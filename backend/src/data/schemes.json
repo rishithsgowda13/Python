@@ -1,0 +1,195 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "description": "Direct income support of ₹6,000 per year to farmer families in three equal installments.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 80,
+      "maxIncome": 200000,
+      "categories": ["farmer"],
+      "states": []
+    },
+    "benefit": "₹6,000/year direct bank transfer in 3 installments of ₹2,000 each.",
+    "applyLink": "https://pmkisan.gov.in/",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "tags": ["agriculture", "income-support", "farmer"]
+  },
+  {
+    "id": "nsp-scholarship",
+    "name": "National Scholarship Portal — Pre-Matric Scholarship",
+    "description": "Scholarships for students from minority communities to pursue pre-matric education.",
+    "eligibility": {
+      "minAge": 5,
+      "maxAge": 20,
+      "maxIncome": 100000,
+      "categories": ["student"],
+      "states": []
+    },
+    "benefit": "Up to ₹10,000/year for tuition, books, and maintenance allowance.",
+    "applyLink": "https://scholarships.gov.in/",
+    "ministry": "Ministry of Minority Affairs",
+    "tags": ["education", "scholarship", "student"]
+  },
+  {
+    "id": "pmay-urban",
+    "name": "PMAY-U (Pradhan Mantri Awas Yojana — Urban)",
+    "description": "Affordable housing for urban poor under the Housing for All mission.",
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 70,
+      "maxIncome": 300000,
+      "categories": ["general", "farmer", "worker", "student"],
+      "states": []
+    },
+    "benefit": "Interest subsidy of up to ₹2.67 lakh on home loans under Credit Linked Subsidy Scheme.",
+    "applyLink": "https://pmaymis.gov.in/",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "tags": ["housing", "subsidy", "urban"]
+  },
+  {
+    "id": "mudra-loan",
+    "name": "MUDRA Loan (Pradhan Mantri MUDRA Yojana)",
+    "description": "Collateral-free loans for micro and small enterprises to start or grow businesses.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": 500000,
+      "categories": ["general", "farmer", "worker"],
+      "states": []
+    },
+    "benefit": "Loans up to ₹10 lakh — Shishu (₹50K), Kishore (₹5L), Tarun (₹10L) — with no collateral.",
+    "applyLink": "https://www.mudra.org.in/",
+    "ministry": "Ministry of Finance",
+    "tags": ["business", "loan", "entrepreneurship"]
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat — PM Jan Arogya Yojana",
+    "description": "World's largest government-funded health insurance scheme for low-income families.",
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 100,
+      "maxIncome": 250000,
+      "categories": ["general", "farmer", "worker", "student"],
+      "states": []
+    },
+    "benefit": "Health cover of ₹5 lakh per family per year for secondary and tertiary hospitalizations.",
+    "applyLink": "https://pmjay.gov.in/",
+    "ministry": "Ministry of Health and Family Welfare",
+    "tags": ["health", "insurance", "medical"]
+  },
+  {
+    "id": "atal-pension",
+    "name": "Atal Pension Yojana (APY)",
+    "description": "Government-backed pension scheme for unorganized sector workers.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "maxIncome": 300000,
+      "categories": ["worker", "farmer", "general"],
+      "states": []
+    },
+    "benefit": "Guaranteed pension of ₹1,000–₹5,000/month after age 60, depending on contribution.",
+    "applyLink": "https://npscra.nsdl.co.in/scheme-details.php",
+    "ministry": "Ministry of Finance",
+    "tags": ["pension", "retirement", "unorganized-sector"]
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "description": "Small savings scheme for the girl child to ensure financial security for education and marriage.",
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 10,
+      "maxIncome": 1000000,
+      "categories": ["student", "general"],
+      "states": [],
+      "gender": "female"
+    },
+    "benefit": "8.2% interest rate (government-linked), tax-free returns, deposits for 15 years.",
+    "applyLink": "https://www.nsiindia.gov.in/",
+    "ministry": "Ministry of Finance",
+    "tags": ["girl-child", "savings", "education"]
+  },
+  {
+    "id": "standup-india",
+    "name": "Stand-Up India",
+    "description": "Bank loans to SC/ST and women entrepreneurs to set up greenfield enterprises.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": 500000,
+      "categories": ["general", "worker"],
+      "states": []
+    },
+    "benefit": "Composite loan between ₹10 lakh and ₹1 crore for setting up a new enterprise.",
+    "applyLink": "https://www.standupmitra.in/",
+    "ministry": "Ministry of Finance",
+    "tags": ["entrepreneurship", "loan", "women", "SC/ST"]
+  },
+  {
+    "id": "pm-svamitva",
+    "name": "PM-SVAMITVA Yojana",
+    "description": "Property rights mapping and record of rights for rural household owners.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 100,
+      "maxIncome": 200000,
+      "categories": ["farmer", "general"],
+      "states": []
+    },
+    "benefit": "Legal property card (Rights of Record), enabling bank loans against property.",
+    "applyLink": "https://svamitva.nic.in/",
+    "ministry": "Ministry of Panchayati Raj",
+    "tags": ["property", "rural", "land-rights"]
+  },
+  {
+    "id": "nrega-mnregs",
+    "name": "MGNREGS (Mahatma Gandhi National Rural Employment Guarantee Scheme)",
+    "description": "Guarantees 100 days of wage employment per financial year to rural households.",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": 150000,
+      "categories": ["farmer", "worker", "general"],
+      "states": []
+    },
+    "benefit": "100 days of guaranteed paid employment at state-level minimum wages per household per year.",
+    "applyLink": "https://nrega.nic.in/",
+    "ministry": "Ministry of Rural Development",
+    "tags": ["employment", "rural", "wages"]
+  },
+  {
+    "id": "post-matric-scholarship",
+    "name": "Post-Matric Scholarship for SC Students",
+    "description": "Centrally sponsored scholarship for Scheduled Caste students pursuing post-matriculation education.",
+    "eligibility": {
+      "minAge": 15,
+      "maxAge": 30,
+      "maxIncome": 250000,
+      "categories": ["student"],
+      "states": []
+    },
+    "benefit": "Full tuition fee coverage + maintenance allowance of ₹380–₹1,200/month based on course level.",
+    "applyLink": "https://scholarships.gov.in/",
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "tags": ["scholarship", "SC", "education", "student"]
+  },
+  {
+    "id": "jsy-scheme",
+    "name": "Janani Suraksha Yojana (JSY)",
+    "description": "Safe motherhood intervention scheme promoting institutional delivery among poor pregnant women.",
+    "eligibility": {
+      "minAge": 14,
+      "maxAge": 45,
+      "maxIncome": 150000,
+      "categories": ["general", "farmer", "worker"],
+      "states": []
+    },
+    "benefit": "Cash incentive of ₹1,400 (rural) and ₹1,000 (urban) on institutional delivery.",
+    "applyLink": "https://nhm.gov.in/",
+    "ministry": "Ministry of Health and Family Welfare",
+    "tags": ["maternal-health", "women", "healthcare"]
+  }
+]
